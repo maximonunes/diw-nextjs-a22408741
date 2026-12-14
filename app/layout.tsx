@@ -5,7 +5,7 @@ import "./globals.css";
 
 export const metadata: Metadata = {
   title: "React & Next.js",
-  description: "Lab 9 de DIW - app em React e Next.js",
+  description: "Labs 9, 10 e 11 de DIW - app em React e Next.js e DEISI Shop",
 };
 
 export default function RootLayout({ children }: LayoutProps<"/">) {
@@ -20,7 +20,7 @@ export default function RootLayout({ children }: LayoutProps<"/">) {
       <body className="flex min-h-screen flex-col items-center justify-start gap-4 p-20">
         <header className="flex flex-col items-center">
           <h1>React & Next.js</h1>
-          <nav className="flex gap-4">
+          <nav className="flex flex-wrap justify-center gap-4">
             <Link href="/" className="hover:underline">
               Intro
             </Link>
@@ -38,6 +38,12 @@ export default function RootLayout({ children }: LayoutProps<"/">) {
             </Link>
             <Link href="/input" className="hover:underline">
               Input
+            </Link>
+            <Link href="/produtos" className="hover:underline">
+              Produtos
+            </Link>
+            <Link href="/categorias" className="hover:underline">
+              Categorias
             </Link>
           </nav>
         </header>
